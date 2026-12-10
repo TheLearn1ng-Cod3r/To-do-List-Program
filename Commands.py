@@ -12,7 +12,7 @@ def new_task(item_list : list = [""]) -> list:
         name = input(" ENTER TASK NAME: ")
         task_temp["Item"] = name
         clear()
-        while True : # Used AI to save time, but understand code function enough, will revisit
+        while True : # Used AI first time around for this loop, revisited and made absolutely sure I understand. The rest of this project is coded by hand (yay!)
             due_date = input("ENTER DUE DATE IN FORMAT YYYY-MM-DD: ").strip()
             try:
                 parsed_date = datetime.fromisoformat(due_date)
